@@ -1,5 +1,9 @@
 # 
+Its all done but you can read through shortest_path_csr.cpp and just know that the 
 
+vector<graphEdge> edges;
+
+ is a collection of data that basicly has a sorceNode a destNode and a weight to it.
 
 == We're Using GitHub Under Protest ==
 
